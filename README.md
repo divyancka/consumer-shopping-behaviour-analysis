@@ -1,48 +1,40 @@
-Consumer Shopping Behaviour Analysis
+# Do Discounts and Subscriptions Increase Customer Spending?
 
-Project Overview
+A Power BI analysis of 3,900 customer records.
 
-This project uses Power BI to analyse consumer shopping behaviour, purchasing patterns, and customer preferences through an interactive dashboard.
+## Business context
+A retailer wants to raise revenue per customer and decide whether its discounts and subscription programme are worth expanding.
 
-Objectives
+## Questions
+1. Which categories bring in the most revenue?
+2. Do discounted purchases have a higher value?
+3. Do subscribers spend or rate differently?
+4. Who receives discounts and subscribes?
 
-- Analyse total and average purchase amounts.
-- Compare spending across product categories and age groups.
-- Explore discount usage and subscription status.
-- Understand customer payment method preferences.
-- Compare review ratings across product categories.
+## Key findings
+| Finding | Evidence | Recommendation |
+|---|---|---|
+| Clothing and Accessories drive revenue | 44.7% and 31.8% of $233K | Prioritise stock and marketing here, after checking margins |
+| Discounts are not linked to larger purchases | $59.28 with vs $60.13 without | Test discounts on a random sample before expanding them |
+| Subscribers do not spend more per purchase | $59.49 vs $59.87; rating 3.74 vs 3.75 | Review what the subscription is meant to achieve |
+| No women receive discounts or subscribe | Men: 63% discounted, 40% subscribed. Women: 0% | Check eligibility rules and data collection |
 
-Tools Used
+## Data checks
+- 3,900 rows: no blank values and no duplicate Customer IDs.
+- Power Query: set data types and removed an unnamed index column.
+- DAX: created the Age Group column and summary measures.
 
-- Power BI Desktop — Dashboard creation and visualisation
-- Power Query — Data cleaning and preparation
-- DAX — Measures and calculated columns
+## Limitations
+- The comparisons show association, not cause. Every subscriber received a discount, and only men did.
+- There are no dates or costs, so trends and profit cannot be measured.
+- The patterns suggest the data may be synthetic.
 
-Dashboard Features
+## Tools
+Power BI Desktop, Power Query, DAX
 
-- KPI cards for total purchase amount, transaction count, average purchase amount, and average review rating.
-- Charts showing purchase amounts by category and age group.
-- Analysis of discounts and subscription status.
-- Customer payment method analysis.
-- Category-wise review ratings.
-- Interactive slicers for category, gender, and subscription status.
+## Files
+- `Consumer_Shopping_Behaviour_Analysis.pbix`: Power BI report
+- `Screenshot (41).png`: dashboard screenshot
 
-Files
-
-- "Consumer_Shopping_Behaviour_Analysis.pbix" — Power BI project file.
-- "Screenshot (41).png" — Dashboard screenshot.
-
-Key Learnings
-
-- Importing and preparing data using Power Query.
-- Creating DAX measures and calculated columns.
-- Building interactive dashboards and KPI cards.
-- Using visualisations to explore customer purchasing patterns.
-
-Purpose
-
-Created as a learning and portfolio project to practise data analysis and visualisation using Power BI.
-
-Author
-
+## Author
 Divyanka Raj
