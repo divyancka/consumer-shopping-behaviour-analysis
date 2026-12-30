@@ -33,7 +33,7 @@ A retailer wants to raise revenue per customer and decide whether its discounts 
 Power BI Desktop, Power Query, DAX
 
 ## Files
-- `Consumer_Shopping_Behaviour_Analysis.pbix`: Power BI report
+- `Consumer_Shopping_Behaviour_Analysis_(1).pbix`: Power BI report
 - `Screenshot (57).png`: dashboard screenshot
 
 ## Author
