@@ -34,7 +34,7 @@ Power BI Desktop, Power Query, DAX
 
 ## Files
 - `Consumer_Shopping_Behaviour_Analysis.pbix`: Power BI report
-- `Screenshot (41).png`: dashboard screenshot
+- `Screenshot (57).png`: dashboard screenshot
 
 ## Author
 Divyanka Raj
